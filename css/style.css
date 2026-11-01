@@ -278,7 +278,7 @@ footer p {
     margin: 0;
 }
 
-/* ===== Accueil : hero ===== */
+/* Accueil : hero */
 header.compact {
     padding-bottom: 10px;
 }
@@ -403,7 +403,7 @@ a.btn-contour:hover {
     color: var(--vert-ecg);
 }
 
-/* ===== Projets : vignettes ===== */
+/* Projets : vignettes  */
 .vignette {
     display: block;
     width: 100%;
@@ -414,7 +414,7 @@ a.btn-contour:hover {
     margin-bottom: 14px;
 }
 
-/* ===== Parcours : timeline plus aérée ===== */
+/* Parcours : timeline plus aérée */
 #parcours li {
     margin-bottom: 22px;
 }
@@ -439,7 +439,7 @@ a.btn-contour:hover {
     }
 }
 
-/* ===== Finitions ===== */
+/* Finitions  */
 body {
     background-image: radial-gradient(circle at 80% 0%, rgba(46, 229, 157, 0.12), transparent 45%);
     background-repeat: no-repeat;

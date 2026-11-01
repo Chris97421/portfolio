@@ -3,7 +3,7 @@ const confirmation = document.querySelector("#confirmation");
 const bouton = formulaire.querySelector("button");
 
 formulaire.addEventListener("submit", function (event) {
-    // On empêche le rechargement de la page : on envoie nous-mêmes le message
+    // On empêche le rechargement de la page , on envoie nous-mêmes le message
     event.preventDefault();
     bouton.disabled = true;
     bouton.textContent = "Envoi en cours...";
