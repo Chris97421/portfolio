@@ -24,29 +24,11 @@
     </header>
 
     <main>
-        <section class="hero">
+        <section class="hero" aria-labelledby="hero-title">
             <div class="hero-texte">
-                <p class="badge"><span class="point" aria-hidden="true"></span>Recherche d'alternance</p>
-                <h1>Christophe MALET</h1>
-                <p class="accroche">Du soin au code : j'apprends vite, je livre.</p>
-                <p class="pitch">Infirmier en reconversion vers le développement et la data, étudiant à Epitech.</p>
-                <div class="boutons">
-                    <a class="btn btn-plein" href="projets.html">Voir mes projets</a>
-                    <a class="btn btn-contour" href="contact.html">Me contacter</a>
-                </div>
-                <svg class="ecg" viewBox="0 0 600 100" aria-hidden="true">
-                    <polyline
-                        points="0,50 150,50 170,50 180,30 190,50 210,50 220,10 230,90 240,50 260,50 275,40 290,50 450,50">
-                        <animate attributeName="stroke-dashoffset" dur="2.5s" repeatCount="indefinite"
-                            values="614;0;0" keyTimes="0;0.75;1" calcMode="linear" />
-                    </polyline>
-                    <text class="coeur-ecg" text-anchor="middle" dominant-baseline="central">&hearts;
-                        <animateMotion dur="2.5s" repeatCount="indefinite" keyTimes="0;0.75;1" keyPoints="0;1;1"
-                            calcMode="linear"
-                            path="M0,50 L150,50 170,50 180,30 190,50 210,50 220,10 230,90 240,50 260,50 275,40 290,50 450,50" />
-                    </text>
-                    <text class="code-ecg" x="470" y="50" dominant-baseline="central">&lt;/&gt;</text>
-                </svg>
+                <h1 id="hero-title">Data et IA en santé</h1>
+                <p class="hero-date">janvier 2027</p>
+                <a class="btn btn-plein" href="contact.html">Me contacter</a>
             </div>
             <img class="photo-hero" src="img/photo.jpg" alt="Portrait de Christophe Malet" width="320" height="320">
         </section>
